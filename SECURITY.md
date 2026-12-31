@@ -1,0 +1,2 @@
+# Security
+Use a trusted private folder. Notes, SQLite files and console output may expose data. Never commit real notes or databases. Checksums cover note text only. They cannot authenticate authors or detect deletion of the final record. Keep independent backups. Review notes as untrusted data before sharing. Relay cannot enforce permissions. Report vulnerabilities privately through GitHub security reporting if enabled. Never post sensitive examples.
